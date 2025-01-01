@@ -5,7 +5,7 @@ Welcome to the official wiki for **CheeseCake Clicker**! Here, you’ll find eve
 
 ## 📖 Table of Contents
 
-1. **[About the Game]( )**  
+1. **[About the Game](https://github.com/Maelus-999/CheeseCakeClicker/wiki/About-the-Game)**  
    Get to know what **CheeseCake Clicker** is all about, the goal of the game, and what makes it so fun!
 
 2. **[How to Play]( )**  
