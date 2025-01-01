@@ -11,13 +11,13 @@ Welcome to the official wiki for **CheeseCake Clicker**! Here, you’ll find eve
 2. **🤔 [How to Play](https://github.com/Maelus-999/CheeseCakeClicker/wiki/How-to-Play)**  
    Learn the basics of the game: how to start, click to earn, and level up your cheesecakes!
 
-3. **[Updates & Changelog](https://github.com/Maelus-999/CheeseCakeClicker/wiki/%F0%9F%93%A2-Updates-&-Changelog)**  
+3. **📢 [Updates & Changelog](https://github.com/Maelus-999/CheeseCakeClicker/wiki/%F0%9F%93%A2-Updates-&-Changelog)**  
    Stay up-to-date with all the latest updates, improvements, and bug fixes.
 
-4. **[FAQ](https://github.com/Maelus-999/CheeseCakeClicker/discussions)**  
+4. **💬 [FAQ](https://github.com/Maelus-999/CheeseCakeClicker/discussions)**  
    Have questions? Check out the frequently asked questions to get quick answers!
 
-5. **[Contributing](https://github.com/Maelus-999/CheeseCakeClicker)**  
+5. **🙌 [Contributing](https://github.com/Maelus-999/CheeseCakeClicker)**  
    Want to help improve **CheeseCake Clicker**? Find out how you can contribute to the project!
 
 
