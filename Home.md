@@ -5,22 +5,19 @@ Welcome to the official wiki for **CheeseCake Clicker**! Here, you’ll find eve
 
 ## 📖 Table of Contents
 
-1. **[About the Game](https://github.com/Maelus-999/CheeseCakeClicker/wiki/About-the-Game)**  
+1. **🎮 [About the Game](https://github.com/Maelus-999/CheeseCakeClicker/wiki/About-the-Game)**  
    Get to know what **CheeseCake Clicker** is all about, the goal of the game, and what makes it so fun!
 
-2. **[How to Play]( )**  
+2. **🤔 [How to Play](https://github.com/Maelus-999/CheeseCakeClicker/wiki/How-to-Play)**  
    Learn the basics of the game: how to start, click to earn, and level up your cheesecakes!
 
-3. **[Features]( )** 
-   A detailed look at all the exciting features in the game, from upgrades to achievements.
-
-4. **[Updates & Changelog]( )**  
+3. **[Updates & Changelog](https://github.com/Maelus-999/CheeseCakeClicker/wiki/%F0%9F%93%A2-Updates-&-Changelog)**  
    Stay up-to-date with all the latest updates, improvements, and bug fixes.
 
-5. **[FAQ]( )**  
+4. **[FAQ](https://github.com/Maelus-999/CheeseCakeClicker/discussions)**  
    Have questions? Check out the frequently asked questions to get quick answers!
 
-6. **[Contributing]( )**  
+5. **[Contributing](https://github.com/Maelus-999/CheeseCakeClicker)**  
    Want to help improve **CheeseCake Clicker**? Find out how you can contribute to the project!
 
 
